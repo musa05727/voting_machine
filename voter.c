@@ -1,3 +1,10 @@
+/*******
+ * Filename: voter.c
+ * Author: Musa Abdul Hamid 
+ * Date: 12/10/26 
+ *******/
+
+
 #include <fcntl.h>
 #include <stdio.h>
 #include <string.h>
@@ -9,6 +16,7 @@ int main(){
     mqd_t mq;
     Voters voter = {0};
 
+    
     mq = mq_open("/votemachine", O_WRONLY);
 
     if(mq == -1){
@@ -22,7 +30,7 @@ int main(){
         if(scanf("%29s", voter.username) != 1){
             break;
         }
-
+        //all candidates
         printf("Candidates (type A, B, or C):\n");
         printf("Candidate A (John Smith)\n");
         printf("Candidate B (George Adam)\n");

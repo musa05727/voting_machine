@@ -1,3 +1,8 @@
+/*****
+ * filename: helper.c 
+ * Author: Musa Abdul Hamid 
+ * Date: 12/10/26
+ */
 #include <stdio.h>
 
 void win_decider(int biggest_index, int candidates[3]){
@@ -6,7 +11,7 @@ void win_decider(int biggest_index, int candidates[3]){
         "George Adam",
         "Thomas Muller"
     };
-
+    //current biggest
     int biggest = candidates[0];
     int tie = 0;
 

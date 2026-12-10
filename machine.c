@@ -1,3 +1,9 @@
+/***********
+ * Filename:machine.c 
+ * Date:12/10/26 
+ * Author: Musa Abdul Hamid 
+ ************/
+
 #include <fcntl.h>
 #include <stdio.h>
 #include <string.h>
@@ -120,5 +126,6 @@ int main(){
     mq_close(mq);
     mq_unlink("/votemachine");
 
+    
     return 0;
 }
