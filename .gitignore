@@ -1,2 +1,4 @@
 voter
 machine
+*.o 
+*.d
