@@ -1,0 +1,1 @@
+void win_decider(int biggest_index, int candidates[3]); 
